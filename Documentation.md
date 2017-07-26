@@ -74,6 +74,8 @@ int weight = person.GetWeight();
 int height = person.GetHeight();
 
 PrintToServer("%s : Weight: %i | Height: %i", name, weight, height);
+
+delete person; // clean up
 ```
 
 There's some example usage. Now go have fun
