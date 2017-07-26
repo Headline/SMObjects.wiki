@@ -60,3 +60,18 @@ methodmap Person < Object
     }
 }
 ```
+
+So now we can create a Person object
+
+```cpp
+Person person = new Person("John", 32, 180);
+
+...
+
+char name[32];
+person.GetName(name, sizeof(name));
+int weight = person.GetWeight();
+int height = person.GetHeight();
+
+PrintToServer("%s : Weight: %i | Height: %i", name, weight, height);
+```
