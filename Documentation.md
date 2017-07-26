@@ -75,3 +75,5 @@ int height = person.GetHeight();
 
 PrintToServer("%s : Weight: %i | Height: %i", name, weight, height);
 ```
+
+There's some example usage. Now go have fun
